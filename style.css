@@ -199,7 +199,7 @@ section.alt { background: var(--bg2); border-top: 1px solid var(--border); borde
   position: relative; overflow: hidden;
   border: 1px solid var(--border);
 }
-.hero-photo { width: 100%; height: 480px; object-fit: cover; object-position: center top; display: block; }
+.hero-photo { width: 100%; height: 480px; object-fit: contain; object-position: center top; display: block; background: var(--bg3); }
 .hero-img-badge {
   position: absolute; bottom: 0; left: 0; right: 0;
   background: rgba(13,13,13,0.88); backdrop-filter: blur(8px);
